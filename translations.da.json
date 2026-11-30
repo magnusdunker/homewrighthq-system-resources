@@ -1,0 +1,11 @@
+{
+  "title": "Systemressourcer",
+  "steps": {
+    "user": { "title": "Systemressourcer", "description": "Sensorer for CPU, hukommelse, disk, netværk og temperatur på {host}." },
+    "options": { "title": "Systemressourcer", "description": "Hvor ofte tallene læses." }
+  },
+  "fields": { "scan_interval": "Opdateringsinterval (sekunder)", "per_core": "En sensor pr. CPU-kerne" },
+  "hints": { "scan_interval": "Mellem 5 og 3600 sekunder", "per_core": "Oprettes slået fra; slå dem til under enheden" },
+  "errors": { "interval": "Intervallet skal være mellem 5 og 3600 sekunder" },
+  "abort": { "already_configured": "Systemressourcer er allerede sat op." }
+}

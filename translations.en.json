@@ -1,0 +1,11 @@
+{
+  "title": "System resources",
+  "steps": {
+    "user": { "title": "System resources", "description": "Sensors for CPU, memory, disk, network and temperature on {host}." },
+    "options": { "title": "System resources", "description": "How often the figures are read." }
+  },
+  "fields": { "scan_interval": "Update interval (seconds)", "per_core": "One sensor per CPU core" },
+  "hints": { "scan_interval": "Between 5 and 3600 seconds", "per_core": "Created disabled; enable them on the device" },
+  "errors": { "interval": "The interval must be between 5 and 3600 seconds" },
+  "abort": { "already_configured": "System resources is already set up." }
+}
